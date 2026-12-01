@@ -1,0 +1,122 @@
+
+# ==========================================
+# Ghost CLI installation
+# ==========================================
+/current
+/versions/
+/system/
+/.ghost-cli
+
+# ==========================================
+# Ghost configuration
+# ==========================================
+/config.*.json
+/config.*.jsonc
+/.config.*.json
+
+# Allow configuration examples
+!/config.example.json
+!/config.development.example.json
+!/config.production.example.json
+
+# ==========================================
+# Ghost persistent content
+# ==========================================
+/content/
+
+# ==========================================
+# Environment variables and secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+ghost.env
+mysql.env
+
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ==========================================
+# Dependencies
+# ==========================================
+node_modules/
+.pnpm-store/
+.npm/
+.yarn/cache/
+
+# ==========================================
+# Databases
+# ==========================================
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# ==========================================
+# Backups and exports
+# ==========================================
+/backups/
+/exports/
+
+*.sql
+*.sql.gz
+*.bak
+*.backup
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+
+# ==========================================
+# Runtime files
+# ==========================================
+*.log
+*.pid
+*.pid.lock
+*.tmp
+*.temp
+
+/logs/
+/tmp/
+/cache/
+/pids/
+
+# ==========================================
+# Build and testing
+# ==========================================
+/dist/
+/build/
+/coverage/
+/test-results/
+/playwright-report/
+
+.eslintcache
+tsconfig.tsbuildinfo
+
+# ==========================================
+# IDE and operating system
+# ==========================================
+.idea/
+.vscode/
+
+.DS_Store
+Thumbs.db
+*.swp
+
+# ==========================================
+# Local AI development configuration
+# ==========================================
+.claude/settings.local.json
+.mcp.local.json
+*.local.md
+.ghostpid

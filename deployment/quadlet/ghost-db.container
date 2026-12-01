@@ -1,0 +1,19 @@
+[Unit]
+Description=Laravo Ghost MySQL Database Container
+After=network-online.target
+
+[Container]
+Image=docker.io/library/mysql:8.0
+ContainerName=ghost-db
+Network=ghost.network
+EnvironmentFile=/etc/laravo-blogs/mysql.env
+Volume=ghost-db.volume:/var/lib/mysql:Z
+HealthCmd=mysqladmin ping -h localhost
+HealthInterval=10s
+HealthRetries=5
+
+[Service]
+Restart=always
+
+[Install]
+WantedBy=multi-user.target default.target

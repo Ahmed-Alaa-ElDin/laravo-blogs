@@ -1,0 +1,9 @@
+[Unit]
+Description=Backup Laravo Ghost Blog (database and content)
+After=ghost.service ghost-db.service
+
+[Service]
+Type=oneshot
+ExecStart=/opt/laravo-blogs/scripts/backup-ghost.sh
+StandardOutput=journal
+StandardError=journal

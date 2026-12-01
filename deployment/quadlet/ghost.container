@@ -1,0 +1,19 @@
+[Unit]
+Description=Laravo Ghost Blog Container
+After=network-online.target ghost-db.service
+Requires=ghost-db.service
+
+[Container]
+Image=localhost/laravo-ghost:latest
+ContainerName=ghost
+Network=ghost.network
+PublishPort=127.0.0.1:2368:2368
+EnvironmentFile=/etc/laravo-blogs/ghost.env
+Volume=ghost-content.volume:/var/lib/ghost/content:Z
+
+[Service]
+Restart=always
+TimeoutStartSec=120
+
+[Install]
+WantedBy=multi-user.target default.target
